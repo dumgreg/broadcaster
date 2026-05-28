@@ -5,7 +5,7 @@
 - [x] **Task 1: Create Flutter Android Project** ✅
   - Create Flutter project, add dependencies, configure AndroidManifest, network security config, initial build
 
-- [ ] **Task 2: Create macOS Swift Menu Bar Project**
+- [x] **Task 2: Create macOS Swift Menu Bar Project** ✅
   - Create project.yml, basic Swift source files, Info.plist, entitlements, Assets catalog, stub MenuBarController, generate and build
 
 ## Phase 2: Android Sender
