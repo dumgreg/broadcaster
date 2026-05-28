@@ -10,7 +10,7 @@
 
 ## Phase 2: Android Sender
 
-- [ ] **Task 3: Notification Data Model and Service**
+- [x] **Task 3: Notification Data Model and Service** ✅
   - Create NotificationData model, NotificationCaptureService, unit tests
 
 - [ ] **Task 4: LocalSend Service**
