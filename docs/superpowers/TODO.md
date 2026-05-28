@@ -13,7 +13,7 @@
 - [x] **Task 3: Notification Data Model and Service** ✅
   - Create NotificationData model, NotificationCaptureService, unit tests
 
-- [ ] **Task 4: LocalSend Service**
+- [x] **Task 4: LocalSend Service** ✅
   - Create localsend_service.dart, unit tests for device discovery
 
 - [ ] **Task 5: Android UI and Integration**
