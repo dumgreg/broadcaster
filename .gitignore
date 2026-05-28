@@ -1,0 +1,26 @@
+# Flutter
+android/.dart_tool/
+android/.flutter-plugins
+android/.flutter-plugins-dependencies
+android/.packages
+android/build/
+android/android_app/
+*.lock
+
+# macOS
+macos/*.xcodeproj/
+macos/*.xcworkspace/
+macos/Pods/
+macos/build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
