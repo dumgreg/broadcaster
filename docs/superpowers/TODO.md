@@ -16,7 +16,7 @@
 - [x] **Task 4: LocalSend Service** ✅
   - Create localsend_service.dart, unit tests for device discovery
 
-- [ ] **Task 5: Android UI and Integration**
+- [x] **Task 5: Android UI and Integration** ✅
   - Create main.dart, HomeScreen, SettingsScreen, BackgroundService, build
 
 ## Phase 3: macOS Receiver
