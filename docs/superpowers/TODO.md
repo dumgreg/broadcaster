@@ -21,13 +21,13 @@
 
 ## Phase 3: macOS Receiver
 
-- [ ] **Task 6: LocalSend Server Implementation**
+- [x] **Task 6: LocalSend Server Implementation** ✅
   - Create NotificationData Swift model, LocalSendHandler, LocalSendServer, build
 
-- [ ] **Task 7: Notification Display Service**
+- [x] **Task 7: Notification Display Service** ✅
   - Create NotificationDisplayService, update Info.plist, build
 
-- [ ] **Task 8: Complete Menu Bar UI**
+- [x] **Task 8: Complete Menu Bar UI** ✅
   - Update ContentView with full UI, create SettingsView, build
 
 ## Phase 4: Integration & Polish
